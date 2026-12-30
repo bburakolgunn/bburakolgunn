@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Burak Olgun</h1>
-<h3 align="center">Java Software Developer</h3>
+<h3 align="center">Mechatronics Engineer</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
